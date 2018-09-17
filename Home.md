@@ -51,4 +51,5 @@ Product manager | 80000₽ | 400000₽ | 1 | 400000₽
 
 ## Другие ресурсы
 [Папка с документацией](https://drive.google.com/drive/folders/1bubhrC7CHSfu8u_FlJeveoX6D2JT4MtR)
+
 [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2198479)
