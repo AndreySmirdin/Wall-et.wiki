@@ -25,7 +25,7 @@
 * Project Owner
 * Scrum master (aka Administrator некоторую часть рабочего дня)
 * Android developer
-* IOS developer
+* iOS developer
 * Backend developer (серверная часть системы, работа с базами данных)
 * Frontend developer (как фронтенд сайта, так и UI приложений)
 * Hardware developer
