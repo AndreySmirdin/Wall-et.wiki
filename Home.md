@@ -49,3 +49,5 @@
 Еда, уборка | 100000₽ | 500000₽ | 1 | 500000₽
 Итого | - | - | - | 5000000₽
 
+## Другие ресурсы
+[Папка с документацией](https://drive.google.com/drive/folders/1bubhrC7CHSfu8u_FlJeveoX6D2JT4MtR)
