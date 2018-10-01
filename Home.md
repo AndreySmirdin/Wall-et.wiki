@@ -22,6 +22,7 @@
 Разработка первой версии | 3 месяца
 Сбор отзывов, второе планирование | 0.5 месяца
 Завершение разработки    | 1.5 месяца
+
 ## Команда проекта
 
 * Project Owner
@@ -55,3 +56,6 @@ Product manager | 80000₽ | 400000₽ | 1 | 400000₽
 [Папка с документацией](https://drive.google.com/drive/folders/1bubhrC7CHSfu8u_FlJeveoX6D2JT4MtR)
 
 [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2198479)
+
+[Диаграмма Гантта](https://drive.google.com/file/d/15FSX4rIC-ltNvpQoM7m-BW7sFEB6Uw0o/view?usp=sharing)
+
